@@ -20,13 +20,13 @@ ARG BASE=debian:trixie-slim
 
 # ---- build args (pinned upstream sources) ------------------------------------
 ARG ROCKET_USERSPACE_REPO=https://github.com/gregordinary/rocket-userspace
-ARG ROCKET_USERSPACE_REF=1a181cd69fd98fafa998cfeca963d35cb5f43c46
+ARG ROCKET_USERSPACE_REF=8d9e9dd7358c77197383e762f10b1635c745cf60
 ARG GGML_ROCKET_REPO=https://github.com/gregordinary/ggml-rocket
-ARG GGML_ROCKET_REF=fb3f14e6b0873911af5d209f15f3b84393afbd54
+ARG GGML_ROCKET_REF=462a500135d3a21aab647a64aade517b32c4de07
 ARG PATCHES_REPO=https://github.com/gregordinary/patches
-ARG PATCHES_REF=314b1b34b561e0b7f92a9893798eda3f3a8abf16
+ARG PATCHES_REF=d916be88f42f7c2e1fd1ce577c9257101a95072b
 ARG LLAMACPP_REPO=https://github.com/ggml-org/llama.cpp
-ARG LLAMACPP_REF=465e49b9cea78a68b9c244ffb48d0ee24a82873d
+ARG LLAMACPP_REF=bed7848a129709574dc070e3f212f82bc256f45b
 
 # ==============================================================================
 # Stage 1: build
